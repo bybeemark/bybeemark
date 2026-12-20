@@ -54,5 +54,5 @@ deactivation, and verification.
 I'm currently seeking Summer 2027 internship opportunities
 in software engineering, AI, and automation.
 
-- [LinkedIn](www.linkedin.com/in/mark-bybee-285bb9428)
+- [LinkedIn](https://www.linkedin.com/in/mark-bybee-285bb9428)
 - [GitHub](https://github.com/bybeemark)
